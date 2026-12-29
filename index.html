@@ -63,6 +63,47 @@ footer{background:#061f3b;color:#d8e4f0;padding:25px 5%;display:flex;justify-con
 <div class="contact-line"><strong>PIN codes:</strong> 110071, 110072, 110073, 110043</div></div>
 <div class="contact-card"><h3>Book a Service</h3><p>For faster assistance, send your name, area, appliance type and issue on WhatsApp.</p><a class="btn" href="https://wa.me/918287866892?text=Name%3A%0AArea%2FPIN%3A%0AAppliance%3A%0AIssue%3A">Send Booking Details</a></div></div>
 </section>
+<div class="contact-card">
+  <h3>Register Your Complaint</h3>
+  <form onsubmit="sendComplaint(event)">
+    <input id="cname" placeholder="Customer Name" required>
+    <input id="cphone" type="tel" placeholder="Mobile Number" required>
+    <input id="caddress" placeholder="Full Address" required>
+
+    <select id="cappliance" required>
+      <option value="">Select Appliance</option>
+      <option>AC</option>
+      <option>TV</option>
+      <option>Washing Machine</option>
+      <option>Refrigerator</option>
+      <option>Geyser</option>
+    </select>
+
+    <input id="cbrand" placeholder="Product Brand">
+    <input id="cmodel" placeholder="Model Number">
+    <textarea id="cproblem" placeholder="Describe Your Problem" required></textarea>
+
+    <button class="btn" type="submit">Submit Complaint</button>
+  </form>
+</div>
+
+<script>
+function sendComplaint(e) {
+  e.preventDefault();
+  const msg = `New Customer Complaint
+Name: ${document.getElementById('cname').value}
+Mobile: ${document.getElementById('cphone').value}
+Address: ${document.getElementById('caddress').value}
+Appliance: ${document.getElementById('cappliance').value}
+Brand: ${document.getElementById('cbrand').value}
+Model: ${document.getElementById('cmodel').value}
+Problem: ${document.getElementById('cproblem').value}`;
+
+  window.open('https://wa.me/918287866892?text=' +
+  encodeURIComponent(msg), '_blank');
+}
+</script>
+
 
 
 </main>
