@@ -67,7 +67,7 @@ footer{background:#061f3b;color:#d8e4f0;padding:25px 5%;display:flex;justify-con
 <div class="contact-card"><h3>Book a Service</h3><p>For faster assistance, send your name, area, appliance type and issue on WhatsApp.</p><a class="btn" href="https://wa.me/918287866892?text=Name%3A%0AArea%2FPIN%3A%0AAppliance%3A%0AIssue%3A">Send Booking Details</a></div></div>
 </section>
 <div class="contact-card">
-  <h3>Register Your Complaint</h3>
+  <h3>Book a Service</h3>
   <form onsubmit="sendComplaint(event)">
     <input id="cname" placeholder="Customer Name" required>
     <input id="cphone" type="tel" placeholder="Mobile Number" required>
@@ -87,10 +87,10 @@ footer{background:#061f3b;color:#d8e4f0;padding:25px 5%;display:flex;justify-con
 </select>
 
     <input id="cbrand" placeholder="Product Brand">
-    <input id="cmodel" placeholder="Model Number">
+  
     <textarea id="cproblem" placeholder="Describe Your Problem" required></textarea>
 
-    <button class="btn" type="submit">Submit Complaint</button>
+    <button class="btn" type="submit">Book a Service</button>
   </form>
 </div>
 
@@ -103,7 +103,7 @@ Mobile: ${document.getElementById('cphone').value}
 Address: ${document.getElementById('caddress').value}
 Appliance: ${document.getElementById('cappliance').value}
 Brand: ${document.getElementById('cbrand').value}
-Model: ${document.getElementById('cmodel').value}
+
 Problem: ${document.getElementById('cproblem').value}`;
 
   window.open('https://wa.me/918287866892?text=' +
